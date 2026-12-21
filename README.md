@@ -62,6 +62,7 @@ python score.py --pred runs/main/grpo/dev.jsonl --ref data/dev.jsonl --base runs
 ```bash
 curl -fL https://github.com/AlexandrKopertehov/hw04_dpo_grpo/releases/download/v1.0/adapter_dpo.zip -o adapter_dpo.zip
 curl -fL https://github.com/AlexandrKopertehov/hw04_dpo_grpo/releases/download/v1.0/adapter_grpo.zip -o adapter_grpo.zip
+mkdir -p adapters/dpo adapters/grpo
 unzip -q adapter_dpo.zip -d adapters/dpo
 unzip -q adapter_grpo.zip -d adapters/grpo
 
